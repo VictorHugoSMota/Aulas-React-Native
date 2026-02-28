@@ -36,7 +36,7 @@ const styles = StyleSheet.creat({
   },
   text:{
     color: "#fff",
-    fontSize: 22,
+    fontSize: 20,
     fontWeight: "bold"
   }
 })
